@@ -1,9 +1,5 @@
 # Hi, I'm Xi Lin 👋
 
-I build practical, interactive web apps and AI-assisted developer workflows.
-
----
-
 ## Featured Project
 
 ### ♠️ [GTO Poker Trainer](https://github.com/xilin7388/gto-poker-trainer) — Offline-Ready No-Limit Hold'em Coach
